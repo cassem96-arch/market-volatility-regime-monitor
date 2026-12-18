@@ -1,0 +1,30 @@
+{
+  "cleaning": {
+    "frequency": "daily",
+    "warmup_start": "2023-09-01",
+    "analysis_start": "2024-01-02",
+    "common_end_date": "2026-12-16",
+    "rows_loaded": 859,
+    "holiday_rows_dropped": 9,
+    "partial_rows_after_end_dropped": 0,
+    "leading_na_rows_dropped": 0,
+    "ffill_counts": {
+      "VIXCLS": 0,
+      "VXVCLS": 24,
+      "VXNCLS": 24,
+      "OVXCLS": 24,
+      "GVZCLS": 24
+    },
+    "total_ffilled_cells": 96,
+    "rows_kept_with_warmup": 850,
+    "obs_in_window": 765,
+    "missing_values_remaining": 0
+  },
+  "regime_cuts": {
+    "regime_series": "VIXCLS",
+    "regime_label": "CBOE VIX",
+    "q33": 15.62,
+    "q67": 18.18
+  },
+  "primary_series": "VIXCLS"
+}

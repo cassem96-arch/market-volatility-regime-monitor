@@ -1,0 +1,6 @@
+series_id,series_name,period_min,period_max,worst_drawdown,worst_drawdown_date
+GVZCLS,Gold Volatility (GVZ),10.93,46.02,-24.66,2026-10-21
+OVXCLS,Crude Oil Volatility (OVX),23.73,120.91,-84.2,2026-12-10
+VIXCLS,S&P 500 Volatility (VIX),11.86,52.33,-38.86,2025-12-24
+VXNCLS,Nasdaq-100 Volatility (VXN),13.59,45.25,-26.52,2025-08-13
+VXVCLS,S&P 500 3-Month Vol (VIX3M),13.95,41.5,-24.08,2026-09-03

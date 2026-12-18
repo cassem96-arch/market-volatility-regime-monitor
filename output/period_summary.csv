@@ -1,0 +1,6 @@
+series_id,series_name,unit,change_kind,start_value,latest_value,total_change,min_value,min_date,max_value,max_date,max_drawdown,max_drawdown_date,unusual_days,latest_trend,latest_ma_short,latest_ma_long
+VIXCLS,S&P 500 Volatility (VIX),index,diff,12.45,23.77,11.32,11.86,2024-05-21,52.33,2025-04-08,-38.86,2025-12-24,65,Uptrend,24.2255,21.1824
+VXVCLS,S&P 500 3-Month Vol (VIX3M),index,diff,15.26,24.51,9.25,13.95,2024-05-21,41.5,2025-04-08,-24.08,2026-09-03,68,Uptrend,24.3,21.9566
+VXNCLS,Nasdaq-100 Volatility (VXN),index,diff,16.2,30.5,14.3,13.59,2024-06-12,45.25,2026-11-20,-26.52,2025-08-13,59,Uptrend,32.8305,29.5256
+OVXCLS,Crude Oil Volatility (OVX),index,diff,36.22,38.91,2.69,23.73,2024-06-18,120.91,2026-03-11,-84.2,2026-12-10,62,Downtrend,43.569,49.772
+GVZCLS,Gold Volatility (GVZ),index,diff,15.85,29.34,13.49,10.93,2024-02-28,46.02,2026-01-29,-24.66,2026-10-21,57,Uptrend,30.924,26.8194

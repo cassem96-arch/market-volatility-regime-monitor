@@ -1,0 +1,66 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "VIXCLS",
+      "name": "S&P 500 Volatility (VIX)",
+      "frequency": "Daily close, index",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1990-01-02",
+      "last_observation": "2026-12-16",
+      "rows": 9642,
+      "sha256": "1824c70b159394a9c3b112002a244694d0d728dff1a4616758ef49af4768576b"
+    },
+    {
+      "series_id": "VXVCLS",
+      "name": "S&P 500 3-Month Vol (VIX3M)",
+      "frequency": "Daily close, index",
+      "url": "https://fred.stlouisfed.org/series/VXVCLS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXVCLS",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2007-12-04",
+      "last_observation": "2026-12-16",
+      "rows": 4966,
+      "sha256": "5d74702144a9f05c113e066de818d5050828e485ae3d7c4d98dc8a9506686fa6"
+    },
+    {
+      "series_id": "VXNCLS",
+      "name": "Nasdaq-100 Volatility (VXN)",
+      "frequency": "Daily close, index",
+      "url": "https://fred.stlouisfed.org/series/VXNCLS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VXNCLS",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2001-02-02",
+      "last_observation": "2026-12-16",
+      "rows": 6749,
+      "sha256": "50243d421605dace3554582e029d1d7f16b59d29c7db788f83a9a4225e1ee161"
+    },
+    {
+      "series_id": "OVXCLS",
+      "name": "Crude Oil Volatility (OVX)",
+      "frequency": "Daily close, index",
+      "url": "https://fred.stlouisfed.org/series/OVXCLS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2007-05-10",
+      "last_observation": "2026-12-16",
+      "rows": 5114,
+      "sha256": "c6e8743cbab736fee5c26c99e5dc3f813779776e071411015857b768fdaf1127"
+    },
+    {
+      "series_id": "GVZCLS",
+      "name": "Gold Volatility (GVZ)",
+      "frequency": "Daily close, index",
+      "url": "https://fred.stlouisfed.org/series/GVZCLS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GVZCLS",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2008-06-03",
+      "last_observation": "2026-12-16",
+      "rows": 4836,
+      "sha256": "fa39a90e38f57add32b424f628d38576b281bc4abbc706399414ccf7c6b81fc8"
+    }
+  ]
+}

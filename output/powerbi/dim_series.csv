@@ -1,0 +1,6 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+VIXCLS,S&P 500 Volatility (VIX),index,diff,"Daily close, index",True,True
+VXVCLS,S&P 500 3-Month Vol (VIX3M),index,diff,"Daily close, index",False,False
+VXNCLS,Nasdaq-100 Volatility (VXN),index,diff,"Daily close, index",False,False
+OVXCLS,Crude Oil Volatility (OVX),index,diff,"Daily close, index",False,False
+GVZCLS,Gold Volatility (GVZ),index,diff,"Daily close, index",False,False

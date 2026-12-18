@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2025-04-09,VIXCLS,S&P 500 Volatility (VIX),33.62,-18.71,Down,Uptrend,High,True
+2025-04-04,VIXCLS,S&P 500 Volatility (VIX),45.31,15.29,Up,Uptrend,High,True
+2024-08-05,VIXCLS,S&P 500 Volatility (VIX),38.57,15.18,Up,Uptrend,High,True
+2024-12-18,VIXCLS,S&P 500 Volatility (VIX),27.62,11.75,Up,Downtrend,High,True
+2026-11-05,VIXCLS,S&P 500 Volatility (VIX),28.18,11.57,Up,Uptrend,High,True
+2024-08-06,VIXCLS,S&P 500 Volatility (VIX),27.71,-10.86,Down,Uptrend,High,True
+2026-11-23,VIXCLS,S&P 500 Volatility (VIX),26.62,-9.27,Down,Uptrend,High,True
+2025-04-03,VIXCLS,S&P 500 Volatility (VIX),30.02,8.51,Up,Uptrend,High,True
+2026-11-20,VIXCLS,S&P 500 Volatility (VIX),35.89,7.45,Up,Uptrend,High,True
+2025-04-10,VIXCLS,S&P 500 Volatility (VIX),40.72,7.1,Up,Uptrend,High,False
